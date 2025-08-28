@@ -1,0 +1,126 @@
+📌 Final Brief: Website Đặt Lịch Book Nail
+🎯 Mục tiêu
+
+Tạo website đặt lịch làm nail đơn giản – dễ sử dụng – không cần đăng ký tài khoản.
+
+Khách hàng chỉ cần chọn dịch vụ, ngày giờ và nhập thông tin → hệ thống kiểm tra lịch → gửi thông báo cho chủ tiệm qua Telegram để liên hệ xác nhận.
+
+Hỗ trợ đa ngôn ngữ (Tiếng Anh – Tiếng Đức) để phục vụ cả khách Việt và khách quốc tế.
+
+🔑 Tính năng chính
+1. Giao diện chung (Landing Page)
+
+Giao diện đẹp, hiện đại, thân thiện trên mobile-first.
+
+Hiển thị:
+
+Logo + menu đơn giản (Trang chủ, Dịch vụ, Đặt lịch).
+
+Danh sách dịch vụ (có hình minh họa, giá tham khảo).
+
+Nút “Đặt lịch ngay” nổi bật.
+
+Switch ngôn ngữ EN/DE ở góc trên (flag icon hoặc dropdown).
+
+2. Form Đặt Lịch (Booking Form)
+
+Trường thông tin:
+
+Họ tên khách hàng
+
+Số điện thoại (bắt buộc)
+
+Chọn dịch vụ (dropdown)
+
+Chọn ngày giờ (calendar + time picker)
+
+Logic kiểm tra:
+
+Mỗi phiên làm việc 1h30’.
+
+Khi khách chọn giờ, hệ thống check database xem slot còn trống không.
+
+Nếu đã có khách → hiển thị thông báo “Khung giờ này đã được đặt, vui lòng chọn thời gian khác”.
+
+3. Xác nhận đặt lịch
+
+Sau khi khách đặt thành công:
+
+Hiển thị màn hình cảm ơn:
+
+EN: “Thank you for booking! We’ll contact you soon to confirm.”
+
+DE: „Vielen Dank für Ihre Buchung! Wir werden Sie bald kontaktieren, um zu bestätigen.“
+
+4. Thông báo qua Telegram
+
+Ngay khi có đơn hàng mới, hệ thống gửi thông báo đến Telegram chủ tiệm qua Telegram Bot API.
+
+Nội dung thông báo gồm:
+
+📌 New booking
+Name: Anna Müller
+Phone: +49 1234567
+Service: Gel Nail
+Time: 14:00, 25/08
+(Booked in German interface)
+
+
+Chủ tiệm chỉ cần đọc Telegram là biết có booking mới và liên hệ confirm ngay.
+
+5. Quản lý lịch (Admin)
+
+Chủ tiệm có giao diện quản lý (hoặc export ra Google Sheet) để xem toàn bộ booking.
+
+Hiển thị theo dạng lịch ngày/tuần, dễ check lịch rảnh/bận.
+
+Cho phép chỉnh sửa/trống slot thủ công nếu cần.
+
+6. Đa ngôn ngữ (EN/DE)
+
+Toàn bộ UI (menu, form, button, thông báo) có thể switch giữa English – Deutsch.
+
+Sử dụng i18n library (VD: next-i18next cho Next.js hoặc vue-i18n cho Vue).
+
+Cấu trúc file dịch:
+
+/locales
+  /en.json
+  /de.json
+
+
+Hệ thống lưu ngôn ngữ người dùng chọn khi tạo booking (để biết họ dùng giao diện nào).
+
+🛠️ Công nghệ đề xuất
+
+Frontend: React + Next.js (SEO + tốc độ) hoặc Vue + Nuxt.
+
+Backend: Node.js (Express/NestJS) hoặc Firebase (serverless, đơn giản).
+
+Database: MongoDB / Firebase / Supabase (lưu lịch đặt).
+
+Notification: Telegram Bot API (gửi tin nhắn tức thì).
+
+Triển khai:
+
+Frontend → Vercel / Netlify.
+
+Backend + DB → Railway / Render / Firebase.
+
+📲 Luồng hoạt động (User Flow)
+
+Khách truy cập website → chọn ngôn ngữ (EN/DE).
+
+Chọn dịch vụ → chọn ngày giờ.
+
+Hệ thống kiểm tra slot trống.
+
+Nếu bận → báo chọn giờ khác.
+
+Nếu trống → lưu booking.
+
+Gửi thông báo booking qua Telegram cho chủ tiệm.
+
+Website hiển thị màn hình cảm ơn.
+
+Chủ tiệm gọi điện xác nhận với khách hàng.

@@ -1,0 +1,109 @@
+{
+  "nav": {
+    "home": "Startseite",
+    "services": "Leistungen",
+    "book": "Jetzt buchen"
+  },
+  "hero": {
+    "title1": "Schöne Nägel,",
+    "title2": "Professionelle Pflege",
+    "subtitle": "Erleben Sie erstklassige Nagelpflege in einer entspannten, modernen Atmosphäre. Buchen Sie noch heute Ihren Termin und lassen Sie sich von unseren Experten verwöhnen.",
+    "cta": "Termin jetzt buchen",
+    "services": "Leistungen ansehen"
+  },
+  "services": {
+    "title": "Unsere Premium-Services",
+    "subtitle": "Entdecken Sie unser Sortiment an professionellen Nagelpflegediensten, die alle darauf ausgelegt sind, Ihnen schöne, gesunde Nägel zu schenken, die Sie lieben werden.",
+    "duration": "1,5 Stunden",
+    "classic": {
+      "title": "Klassische Maniküre",
+      "description": "Komplette Nagelpflege mit Feilen, Nagelhautbehandlung und Premium-Lackauftrag."
+    },
+    "gel": {
+      "title": "Gel-Nägel",
+      "description": "Langanhaltender Gel-Lack, der wochenlang perfekt bleibt. Kratzfest und hochglänzend."
+    },
+    "art": {
+      "title": "Nail Art",
+      "description": "Individuelle künstlerische Designs, die Ihre Persönlichkeit zum Ausdruck bringen. Von elegant bis gewagt schaffen wir einzigartige Looks."
+    },
+    "pedicure": {
+      "title": "Luxus-Pediküre",
+      "description": "Entspannende Fußbehandlung mit Peeling, Massage und perfektem Lackauftrag."
+    },
+    "french": {
+      "title": "French Maniküre",
+      "description": "Zeitlose Eleganz mit perfekten weißen Spitzen und natürlicher Basis. Klassische Raffinesse vom Feinsten."
+    },
+    "repair": {
+      "title": "Nagelreparatur & Pflege",
+      "description": "Spezialisierte Behandlung für beschädigte Nägel. Stärkung und Wiederherstellung für gesundes Nagelwachstum."
+    },
+    "cta": "Buchen Sie jetzt Ihren Service"
+  },
+  "booking": {
+    "title": "Buchen Sie Ihren Termin",
+    "subtitle": "Wählen Sie Ihren bevorzugten Service und Ihre bevorzugte Zeit. Wir werden Sie kontaktieren, um Ihre Buchung zu bestätigen.",
+    "form": {
+      "name": "Vollständiger Name *",
+      "name.placeholder": "Geben Sie Ihren vollständigen Namen ein",
+      "phone": "Telefonnummer *",
+      "phone.placeholder": "+49 1234567890",
+      "service": "Service auswählen *",
+      "service.placeholder": "Wählen Sie einen Service...",
+      "date": "Bevorzugtes Datum *",
+      "time": "Bevorzugte Zeit *",
+      "time.placeholder": "Zeit auswählen...",
+      "notes": "Zusätzliche Notizen (Optional)",
+      "notes.placeholder": "Besondere Wünsche oder Vorlieben...",
+      "terms": "Ich stimme den Allgemeinen Geschäftsbedingungen und der Datenschutzrichtlinie zu.",
+      "submit": "Termin buchen"
+    },
+    "availability": {
+      "available": "✓ Dieser Zeitslot ist verfügbar!",
+      "unavailable": "⚠ Dieser Zeitslot ist bereits gebucht. Bitte wählen Sie eine andere Zeit.",
+      "checking": "Verfügbarkeit wird geprüft..."
+    }
+  },
+  "success": {
+    "title": "Buchung bestätigt!",
+    "message": "Vielen Dank für Ihre Buchung! Wir werden Sie bald kontaktieren, um Ihre Termindetails zu bestätigen.",
+    "details": "Ihre Buchungsdetails:",
+    "service": "Service:",
+    "date": "Datum:",
+    "time": "Zeit:",
+    "price": "Preis:",
+    "close": "Perfekt! Schließen"
+  },
+  "footer": {
+    "description": "Professionelle Nagelpflegedienste in einer entspannten, modernen Umgebung. Wir sind bestrebt, außergewöhnliche Schönheitsbehandlungen anzubieten, die Sie selbstbewusst und schön fühlen lassen.",
+    "contact": {
+      "title": "Kontakt"
+    },
+    "hours": {
+      "title": "Öffnungszeiten",
+      "monday": "Montag",
+      "tuesday": "Dienstag",
+      "wednesday": "Mittwoch",
+      "thursday": "Donnerstag",
+      "friday": "Freitag",
+      "saturday": "Samstag",
+      "sunday": "Sonntag",
+      "closed": "Geschlossen"
+    },
+    "copyright": "© 2024 Elegant Nails. Alle Rechte vorbehalten."
+  },
+  "testimonial": {
+    "text": "Erstaunlicher Service! Meine Nägel sehen absolut perfekt aus.",
+    "author": "- Sarah M."
+  },
+  "admin": {
+    "title": "Buchungsverwaltung",
+    "subtitle": "Alle Termine verwalten und anzeigen",
+    "bookings": "Aktuelle Buchungen",
+    "noBookings": "Keine Buchungen gefunden",
+    "confirm": "Bestätigen",
+    "confirmed": "Bestätigt",
+    "pending": "Ausstehend"
+  }
+}

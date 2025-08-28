@@ -1,0 +1,109 @@
+{
+  "nav": {
+    "home": "Home",
+    "services": "Services",
+    "book": "Book Now"
+  },
+  "hero": {
+    "title1": "Beautiful Nails,",
+    "title2": "Professional Care",
+    "subtitle": "Experience premium nail care in a relaxing, modern environment. Book your appointment today and let us pamper you with our expert services.",
+    "cta": "Book Appointment Now",
+    "services": "View Services"
+  },
+  "services": {
+    "title": "Our Premium Services",
+    "subtitle": "Discover our range of professional nail care services, each designed to give you beautiful, healthy nails that you'll love.",
+    "duration": "1.5 hours",
+    "classic": {
+      "title": "Classic Manicure",
+      "description": "Complete nail care including filing, cuticle treatment, and premium polish application."
+    },
+    "gel": {
+      "title": "Gel Nails",
+      "description": "Long-lasting gel polish that stays perfect for weeks. Chip-resistant and high-gloss finish."
+    },
+    "art": {
+      "title": "Nail Art",
+      "description": "Custom artistic designs that express your personality. From elegant to bold, we create unique looks."
+    },
+    "pedicure": {
+      "title": "Luxury Pedicure",
+      "description": "Relaxing foot treatment with exfoliation, massage, and perfect polish application."
+    },
+    "french": {
+      "title": "French Manicure",
+      "description": "Timeless elegance with perfect white tips and natural base. Classic sophistication at its finest."
+    },
+    "repair": {
+      "title": "Nail Repair & Care",
+      "description": "Specialized treatment for damaged nails. Strengthening and restoration for healthy nail growth."
+    },
+    "cta": "Book Your Service Now"
+  },
+  "booking": {
+    "title": "Book Your Appointment",
+    "subtitle": "Choose your preferred service and time. We'll contact you to confirm your booking.",
+    "form": {
+      "name": "Full Name *",
+      "name.placeholder": "Enter your full name",
+      "phone": "Phone Number *",
+      "phone.placeholder": "+49 1234567890",
+      "service": "Select Service *",
+      "service.placeholder": "Choose a service...",
+      "date": "Preferred Date *",
+      "time": "Preferred Time *",
+      "time.placeholder": "Select time...",
+      "notes": "Additional Notes (Optional)",
+      "notes.placeholder": "Any special requests or preferences...",
+      "terms": "I agree to the terms and conditions and privacy policy.",
+      "submit": "Book Appointment"
+    },
+    "availability": {
+      "available": "✓ This time slot is available!",
+      "unavailable": "⚠ This time slot is already booked. Please choose another time.",
+      "checking": "Checking availability..."
+    }
+  },
+  "success": {
+    "title": "Booking Confirmed!",
+    "message": "Thank you for booking! We'll contact you soon to confirm your appointment details.",
+    "details": "Your Booking Details:",
+    "service": "Service:",
+    "date": "Date:",
+    "time": "Time:",
+    "price": "Price:",
+    "close": "Perfect! Close"
+  },
+  "footer": {
+    "description": "Professional nail care services in a relaxing, modern environment. We're dedicated to providing exceptional beauty treatments that make you feel confident and beautiful.",
+    "contact": {
+      "title": "Contact Us"
+    },
+    "hours": {
+      "title": "Opening Hours",
+      "monday": "Monday",
+      "tuesday": "Tuesday",
+      "wednesday": "Wednesday", 
+      "thursday": "Thursday",
+      "friday": "Friday",
+      "saturday": "Saturday",
+      "sunday": "Sunday",
+      "closed": "Closed"
+    },
+    "copyright": "© 2024 Elegant Nails. All rights reserved."
+  },
+  "testimonial": {
+    "text": "Amazing service! My nails look absolutely perfect.",
+    "author": "- Sarah M."
+  },
+  "admin": {
+    "title": "Booking Management",
+    "subtitle": "Manage and view all appointments",
+    "bookings": "Recent Bookings",
+    "noBookings": "No bookings found",
+    "confirm": "Confirm",
+    "confirmed": "Confirmed",
+    "pending": "Pending"
+  }
+}
